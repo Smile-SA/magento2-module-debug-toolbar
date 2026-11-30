@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [7.1.0] - Unreleased
+## [7.1.0] - 2026-11-30
 [7.1.0]: https://github.com/Smile-SA/magento2-module-debug-toolbar/compare/7.0.3...7.1.0
 
 - Supported platforms: Magento 2.4.6 and later, Mage-OS 1.0.0 and later (tested up to Magento 2.4.9 and Mage-OS 4.0), PHP 8.1 to 8.5
